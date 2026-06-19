@@ -1,0 +1,7 @@
+.png
+*ipynb_checkpoints*
+*cache*
+*workspace*
+*settings.json*
+.env
+.venv
